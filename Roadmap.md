@@ -8,5 +8,5 @@ Thinks to implement:
 - AST manipulation
 
 Suggestion: 
-* Parser/Lexer/AST -> [sqlparser-rs](https://github.com/sqlparser-rs/sqlparser-rs)
+* Parser/Lexer/AST -> [chumsky](https://github.com/zesterer/chumsky)
 * LSP Integration: [Tower-lsp](https://github.com/ebkalderon/tower-lsp)
